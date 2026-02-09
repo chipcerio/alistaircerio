@@ -1,45 +1,48 @@
-import ScrollReveal from "./ScrollReveal";
-import SectionHeader from "./SectionHeader";
+import ScrollReveal from './ScrollReveal'
+import SectionHeader from './SectionHeader'
 
 const skillCategories = [
   {
-    title: "Frontend",
+    title: 'Frontend',
+    skills: ['React', 'Next.js', 'TypeScript', 'Tailwind CSS', 'Material UI', 'ShadCN/UI'],
+  },
+  {
+    title: 'Mobile',
+    skills: ['React Native', 'Expo', 'iOS', 'Android'],
+  },
+  {
+    title: 'State Management',
+    skills: ['Zustand', 'TanStack Query', 'React Context API'],
+  },
+  {
+    title: 'Backend & APIs',
+    skills: ['NestJS', 'Node.js', 'GraphQL', 'REST APIs'],
+  },
+  {
+    title: 'Tools & DevOps',
     skills: [
-      "React",
-      "Next.js",
-      "TypeScript",
-      "Tailwind CSS",
-      "Material UI",
-      "ShadCN/UI",
+      'Git',
+      'GitHub',
+      'Jira',
+      'Sentry',
+      'Vercel',
+      'Supabase',
+      'Clerk',
+      'AWS Amplify',
+      'Firebase',
     ],
   },
   {
-    title: "Mobile",
-    skills: ["React Native", "Expo", "iOS", "Android"],
-  },
-  {
-    title: "State Management",
-    skills: ["Context API", "Redux", "React Query"],
-  },
-  {
-    title: "Backend & APIs",
-    skills: ["NestJS", "Node.js", "GraphQL", "REST APIs"],
-  },
-  {
-    title: "Tools & DevOps",
-    skills: ["Git", "GitHub", "Jira", "Sentry", "AWS Amplify", "VS Code"],
-  },
-  {
-    title: "Practices",
+    title: 'Practices',
     skills: [
-      "Agile / Scrum",
-      "Code Reviews",
-      "Clean Architecture",
-      "Responsive Design",
-      "Figma to Code",
+      'Agile / Scrum',
+      'Code Reviews',
+      'Clean Architecture',
+      'Responsive Design',
+      'Figma to Code',
     ],
   },
-];
+]
 
 export default function Skills() {
   return (
@@ -72,5 +75,5 @@ export default function Skills() {
         </div>
       </div>
     </section>
-  );
+  )
 }

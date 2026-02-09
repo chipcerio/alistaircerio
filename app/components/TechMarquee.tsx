@@ -1,22 +1,23 @@
 const technologies = [
-  "React",
-  "Next.js",
-  "React Native",
-  "Expo",
-  "TypeScript",
-  "GraphQL",
-  "Redux",
-  "React Query",
-  "NestJS",
-  "Tailwind CSS",
-  "Material UI",
-  "ShadCN/UI",
-  "AWS Amplify",
-  "Sentry",
-];
+  'React',
+  'Next.js',
+  'React Native',
+  'Expo',
+  'TypeScript',
+  'TanStack Query',
+  'NestJS',
+  'Tailwind CSS',
+  'ShadCN',
+  'Supabase',
+  'PostgreSQL',
+  'GraphQL',
+  'REST',
+  'Android',
+  'iOS',
+]
 
 export default function TechMarquee() {
-  const doubled = [...technologies, ...technologies];
+  const doubled = [...technologies, ...technologies]
 
   return (
     <div className="overflow-hidden border-y border-line py-5">
@@ -31,5 +32,5 @@ export default function TechMarquee() {
         ))}
       </div>
     </div>
-  );
+  )
 }
