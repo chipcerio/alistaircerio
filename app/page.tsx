@@ -1,11 +1,11 @@
-import Navigation from "./components/Navigation";
-import Hero from "./components/Hero";
-import TechMarquee from "./components/TechMarquee";
-import About from "./components/About";
-import Skills from "./components/Skills";
-import Experience from "./components/Experience";
-import Projects from "./components/Projects";
-import Contact from "./components/Contact";
+import Navigation from './components/Navigation'
+import Hero from './components/Hero'
+import TechMarquee from './components/TechMarquee'
+import About from './components/About'
+import Skills from './components/Skills'
+import Experience from './components/Experience'
+import Projects from './components/Projects'
+import Contact from './components/Contact'
 
 export default function Home() {
   return (
@@ -37,5 +37,5 @@ export default function Home() {
         <rect width="100%" height="100%" filter="url(#grain)" />
       </svg>
     </>
-  );
+  )
 }
