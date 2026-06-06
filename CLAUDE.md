@@ -5,11 +5,11 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ## Commands
 
 ```bash
-npm run dev          # Start dev server at localhost:3000
-npm run build        # Production build
-npm run lint         # Run ESLint
-npm run format       # Prettier write (all files)
-npm run format:check # Prettier check without writing
+pnpm dev             # Start dev server at localhost:3000
+pnpm build           # Production build
+pnpm lint            # Run ESLint
+pnpm format          # Prettier write (all files)
+pnpm format:check    # Prettier check without writing
 ```
 
 Pre-commit hooks (husky + lint-staged) automatically run `prettier --write` and `eslint --fix` on staged `*.{js,jsx,ts,tsx,json,css,md}` files.
